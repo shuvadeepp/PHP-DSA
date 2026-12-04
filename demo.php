@@ -1,22 +1,74 @@
 <?php
 
+$arr = [1, 2, 3, 4, 5, 6, 7];
+
+foreach ($arr as $n) {
+    if ($n % 2 == 0) {
+        break; // Stop loop when an even number is encountered
+    }
+    echo $n . "\n";
+}
+// echo $a;
+// $a =10;
+
+// function coutLetter($alpha){
+
+//     $lowerCase = strtolower($alpha);
+//     $storeChar = [];
+    
+//     for($i=0; $i<strlen($lowerCase); $i++){
+//         $char = $lowerCase[$i]; 
+      
+//         if(($char >= 'a') && ($char <= 'z')){
+//             // echo "storeChar :: "; $storeChar[$char];
+//             if(!empty($storeChar[$char])){
+//                 $storeChar[$char]++;
+//             } else {
+//                 $storeChar[$char] = 1;
+//             }
+//         }
+//     }
+//     return $storeChar;
+    
+// }
+// $str = "Hello World";
+// $letter = coutLetter($str);
+// echo'<pre>';print_r($letter);
+
+
+
+// function coutLetter($letter){
+//     $letter     = strtolower(($letter));
+//     $char       = str_split($letter);
+//     $alphabet   = array_count_values(array_filter($char, function($c){
+//         return ctype_alpha($c);
+//     }));
+    
+//     return $alphabet;
+// }
+
+// $str = 'hello world';
+// $letter = coutLetter($str);
+
+// echo'<pre>';print_r($letter);
+
 // Reverse number another way.
 
-function reverseNumber($revNum){
-    // echo $revNum;
-    $reversed=0;
-    while($revNum != 0) {
-        $digit=$revNum%10;
-        $reversed=$reversed * 10 + $digit;
-        $revNum= (int)$revNum/10;
-        // echo $revNum; 
-    }
-    return $reversed;
-}
+// function reverseNumber($revNum){
+//     // echo $revNum;
+//     $reversed=0;
+//     while($revNum != 0) {
+//         $digit=$revNum%10;
+//         $reversed=$reversed * 10 + $digit;
+//         $revNum= (int)$revNum/10;
+//         // echo $revNum; 
+//     }
+//     return $reversed;
+// }
 
-$revNum=987654;
-$reverseNumber=reverseNumber($revNum);
-echo $reverseNumber;
+// $revNum=987654;
+// $reverseNumber=reverseNumber($revNum);
+// echo $reverseNumber;
 
 
 
